@@ -1,5 +1,7 @@
 # ASCII Art Converter
 
+<img src="docs/demo.gif" alt="ASCII Art Converter playing a video as ASCII, switching styles, and rendering a cat photo in Realism Mode" width="800" />
+
 ![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python&logoColor=white)
 ![PyQt6](https://img.shields.io/badge/PyQt6-GUI-green?style=for-the-badge&logo=qt&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-red?style=for-the-badge&logo=opencv&logoColor=white)
